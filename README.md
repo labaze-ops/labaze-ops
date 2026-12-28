@@ -1,14 +1,17 @@
 
 <div align="center">
 
-<!-- HERO -->
-<p>
-  <sub>Y O A N &nbsp; B O R N E</sub>
-</p>
+<!-- ANIMATED HERO -->
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2500&pause=1200&color=00D9FF&center=true&vCenter=true&width=950&height=90&lines=FULL+STACK+DEVELOPER;FULL+STACK+DEVELOPER"
-  alt="FULL STACK DEVELOPER"
+src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050816,25:101B45,55:312E81,80:581C87,100:050816&text=FULL%20STACK%20DEVELOPER&fontColor=00D9FF&fontSize=48&fontAlignY=43&desc=Y%20O%20A%20N%20%20B%20O%20R%20N%20E&descSize=16&descColor=C4B5FD&descAlignY=65&animation=twinkling"
+width="100%"
+alt="Full Stack Developer"
+/>
+
+<img
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=BC8CFF&center=true&vCenter=true&width=700&lines=Building+modern+web+applications;Frontend+%7C+Backend+%7C+DevOps;Always+learning%2C+always+building"
+alt="Developer tagline"
 />
 
 <br/>
@@ -19,10 +22,6 @@
 <a href="mailto:borne.yoan@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=BC8CFF&center=true&vCenter=true&width=700&lines=Building+modern+web+applications;Frontend+%7C+Backend+%7C+DevOps;Always+learning%2C+always+building" alt="Developer tagline" />
 
 </div>
 
