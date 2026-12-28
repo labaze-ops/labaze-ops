@@ -2,7 +2,14 @@
 <div align="center">
 
 <!-- HERO -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090D18,45:172554,100:6D28D9&text=FULL%20STACK%20DEVELOPER&fontColor=00D9FF&fontSize=58&fontAlignY=42&desc=YOAN%20BORNE&descSize=18&descColor=C4B5FD&descAlignY=62&animation=fadeIn" width="100%" />
+<p>
+  <sub>Y O A N &nbsp; B O R N E</sub>
+</p>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2500&pause=1200&color=00D9FF&center=true&vCenter=true&width=950&height=90&lines=FULL+STACK+DEVELOPER;FULL+STACK+DEVELOPER"
+  alt="FULL STACK DEVELOPER"
+/>
 
 <br/>
 
@@ -15,7 +22,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+modern+web+applications;Frontend+%7C+Backend+%7C+DevOps;Always+learning%2C+always+building" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=BC8CFF&center=true&vCenter=true&width=700&lines=Building+modern+web+applications;Frontend+%7C+Backend+%7C+DevOps;Always+learning%2C+always+building" alt="Developer tagline" />
 
 </div>
 
@@ -89,6 +96,7 @@ Exploration de Docker, Kubernetes et des nouvelles pratiques de développement.
 
 
 <!-- TECH STACK -->
+
 <h2 align="center">⚡ TECHNOLOGY ECOSYSTEM</h2>
 
 <h3 align="center">Frontend Engineering</h3>
@@ -116,6 +124,7 @@ Exploration de Docker, Kubernetes et des nouvelles pratiques de développement.
 
 
 <!-- GITHUB STATS -->
+
 <h2 align="center">📊 GITHUB PERFORMANCE</h2>
 
 <p align="center">
@@ -134,6 +143,7 @@ Exploration de Docker, Kubernetes et des nouvelles pratiques de développement.
 
 
 <!-- DEVELOPER ANALYTICS -->
+
 <h2 align="center">📈 DEVELOPER ANALYTICS</h2>
 
 <p align="center">
@@ -147,6 +157,7 @@ Exploration de Docker, Kubernetes et des nouvelles pratiques de développement.
 
 
 <!-- CONTRIBUTION SNAKE -->
+
 <h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
 
 <p align="center">
@@ -166,6 +177,7 @@ width="100%"
 
 
 <!-- FOOTER -->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:090D18&height=130&section=footer" width="100%" />
