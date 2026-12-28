@@ -45,7 +45,6 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 
 <div align="center">
 <img height="180" src="./profile/stats.svg" alt="GitHub statistics" />
-<img height="180" src="./profile/top-langs.svg" alt="Most used languages" />
 </div>
 
 <h2 align="center">📈 GitHub Metrics</h2>
