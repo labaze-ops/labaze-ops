@@ -53,7 +53,21 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
   />
 </p>
 </div>
-<h2 align="center">📈 GitHub Metrics</h2>
+
+<h2 align="center">📈 Developer Analytics</h2>
+
+<p align="center">
+  <i>Technology insights • Coding activity • Developer statistics</i>
+</p>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/main/profile/metrics.svg"
+    alt="GitHub Developer Analytics"
+    width="100%"
+  />
+</p>
+
 
 
 <h2 align="center">🐍 Contribution Activity</h2>
