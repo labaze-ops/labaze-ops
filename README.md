@@ -1,28 +1,62 @@
 
-# Bienvenue sur mon profil 👋
+<h1 align="center">👋 Hey, moi c'est Yoan !</h1>
 
-## À propos ℹ️
+<h3 align="center">
+  💻 Développeur Fullstack | Passionné de développement web
+</h3>
 
-Je suis un développeur fullstack passionné, spécialisé dans les technologies suivantes :
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Angular+%7C+Symfony;Node.js+%7C+Python+%7C+Docker;Always+learning+new+technologies" alt="Typing SVG" />
+</p>
 
-- **WEBPACK :** Utilisation de Webpack pour la gestion des dépendances et des builds.
-- **Frontend :** ReactJS (REDUX), Angular (NGXS)
-- **Backend :** Expertise en PHP/Symfony pour la création d'applications web robustes.
-- **Base de données :** Expérience avec MongoDB, Mysql ou encore PostgreSQL.
-- **Stack MERN :$** Express.js, React.js et Node.js (la stack MERN) pour des applications modernes et scalables.
-- **Conteneurisation :** Utilisation de Docker pour l'isolation et la distribution des applications.
-- **Déploiement :** Me formant sur Kubernetes pour la gestion d'orchestration de conteneurs, également utilisation de Vercel.
+---
 
-Je suis également impliqué dans des projets en Python, où j'explore différentes bibliothèques et frameworks pour résoudre des problèmes variés.
+## 🚀 À propos de moi
 
+Développeur Fullstack passionné, j'aime concevoir des applications web modernes, robustes et évolutives.
 
-## Me contacter 📧
+- ⚛️ **Frontend :** React.js, Redux, Angular, NGXS
+- ⚙️ **Backend :** PHP, Symfony, Node.js, Express.js
+- 🐍 **Autres langages :** Python
+- 🗄️ **Bases de données :** MongoDB, MySQL, PostgreSQL
+- 📦 **Build :** Webpack
+- 🐳 **Conteneurisation :** Docker
+- ☸️ **Orchestration :** Kubernetes (en apprentissage)
+- 🚀 **Déploiement :** Vercel
 
-Vous pouvez me contacter par email à [borne.yoan@gmail.com](mailto:borne.yoan@gmail.com) ou via [LinkedIn](https://www.linkedin.com/in/yoan-borne/).
+Je suis toujours curieux de découvrir de nouvelles technologies et d'améliorer mes compétences à travers mes projets.
 
-N'hésitez pas à explorer mes projets ci-dessous et à me faire part de vos commentaires et suggestions !
+---
 
-<h2 align="center">🐍 My GitHub Contributions</h2>
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,redux,angular,webpack&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,symfony,nodejs,express,python&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,docker,kubernetes,vercel&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-00F7FF?style=for-the-badge&logo=database&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=labaze-ops&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=BC8CFF" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=labaze-ops&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF" />
+</p>
+
+---
+
+## 🐍 My GitHub Contributions
 
 <p align="center">
   <picture>
@@ -36,4 +70,21 @@ N'hésitez pas à explorer mes projets ci-dessous et à me faire part de vos com
       width="100%"
     />
   </picture>
+</p>
+
+---
+
+## 📫 Me contacter
+
+<p align="center">
+  <a href="mailto:borne.yoan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-00F7FF?style=for-the-badge&logo=gmail&logoColor=black" />
+  </a>
+  <a href="https://www.linkedin.com/in/yoan-borne/">
+    <img src="https://img.shields.io/badge/LinkedIn-BC8CFF?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Merci de visiter mon profil GitHub !
 </p>
