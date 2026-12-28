@@ -22,13 +22,63 @@
 
 
 <!-- ABOUT -->
-<h2 align="center">👨‍💻 ABOUT ME</h2>
+
+<h2 align="center">👨‍💻 À PROPOS DE MOI</h2>
 
 <div align="center">
 
-Full Stack Developer passionate about building modern, scalable and robust applications.
+### Bonjour, moi c'est Yoan Borne 👋
 
-I enjoy designing intuitive interfaces, developing powerful backends and exploring new technologies.
+**Développeur Full Stack**
+
+Passionné par la création d'applications modernes, évolutives et robustes.
+
+J'aime explorer de nouvelles technologies et transformer des idées en projets concrets.
+
+<br/>
+
+<table>
+<tr>
+<td align="center">💻</td>
+<td>
+
+**Développement Frontend**
+
+Création d'interfaces modernes et intuitives avec React, Redux et Angular.
+
+</td>
+</tr>
+<tr>
+<td align="center">⚙️</td>
+<td>
+
+**Développement Backend**
+
+Conception d'API et d'applications robustes avec Node.js, Express.js et Symfony.
+
+</td>
+</tr>
+<tr>
+<td align="center">🗄️</td>
+<td>
+
+**Bases de données**
+
+Expérience avec MongoDB, MySQL et PostgreSQL.
+
+</td>
+</tr>
+<tr>
+<td align="center">🚀</td>
+<td>
+
+**Évolution & apprentissage**
+
+Exploration de Docker, Kubernetes et des nouvelles pratiques de développement.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
