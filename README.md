@@ -22,3 +22,8 @@ Vous pouvez me contacter par email à [borne.yoan@gmail.com](mailto:borne.yoan@g
 
 N'hésitez pas à explorer mes projets ci-dessous et à me faire part de vos commentaires et suggestions !
 
+## 🐍 My GitHub Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/output/github-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+</p>
