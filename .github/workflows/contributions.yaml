@@ -1,0 +1,83 @@
+
+name: Update Yearly Contributions
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 5 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  contributions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Get yearly contributions
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          YEAR=$(date -u +%Y)
+          LAST_YEAR=$((YEAR - 1))
+          NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+          QUERY='query($from: DateTime!, $to: DateTime!) {
+            user(login: "labaze-ops") {
+              contributionsCollection(from: $from, to: $to) {
+                contributionCalendar {
+                  totalContributions
+                }
+              }
+            }
+          }'
+
+          get_total() {
+            FROM="$1"
+            TO="$2"
+
+            curl -fsS https://api.github.com/graphql \
+              -H "Authorization: bearer $GH_TOKEN" \
+              -H "Content-Type: application/json" \
+              --data "$(jq -n \
+                --arg query "$QUERY" \
+                --arg from "$FROM" \
+                --arg to "$TO" \
+                '{query:$query,variables:{from:$from,to:$to}}')" \
+              | jq -er '.data.user.contributionsCollection.contributionCalendar.totalContributions'
+          }
+
+          PREVIOUS=$(get_total \
+            "${LAST_YEAR}-01-01T00:00:00Z" \
+            "${LAST_YEAR}-12-31T23:59:59Z")
+
+          CURRENT=$(get_total \
+            "${YEAR}-01-01T00:00:00Z" \
+            "$NOW")
+
+          mkdir -p profile
+
+          cat > profile/contributions.svg <<EOF
+          <svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+            <rect width="900" height="180" rx="18" fill="#0D1117"/>
+            <text x="450" y="38" text-anchor="middle" fill="#00D9FF" font-family="Arial" font-size="21" font-weight="bold">YEARLY CONTRIBUTIONS</text>
+            <text x="225" y="85" text-anchor="middle" fill="#BC8CFF" font-family="Arial" font-size="17">${LAST_YEAR}</text>
+            <text x="225" y="137" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">${PREVIOUS}</text>
+            <text x="675" y="85" text-anchor="middle" fill="#BC8CFF" font-family="Arial" font-size="17">${YEAR}</text>
+            <text x="675" y="137" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">${CURRENT}</text>
+            <path d="M450 65 V145" stroke="#30363D" stroke-width="2"/>
+          </svg>
+          EOF
+
+      - name: Save contributions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/contributions.svg
+          git commit -m "Update yearly contributions" || exit 0
+          git push
