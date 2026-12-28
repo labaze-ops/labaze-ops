@@ -21,6 +21,7 @@ jobs:
           user: labaze-ops
           filename: profile/metrics.svg
 
+          # Modern dark dashboard
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Europe/Paris
@@ -33,10 +34,23 @@ jobs:
           plugin_languages_colors: 0:#00D9FF, 1:#BC8CFF, 2:#7B61FF, 3:#38BDF8, 4:#A78BFA, 5:#22D3EE, 6:#8B5CF6, 7:#C084FC
           plugin_languages_other: yes
 
-          # Visual customization
+          # Clean visual styling
           extras_css: |
+            svg {
+              background-color: #0D1117 !important;
+            }
+
             h2 {
               color: #00D9FF !important;
-              border-bottom: 1px solid #BC8CFF !important;
-              padding-bottom: 8px !important;
+              border-bottom: 1px solid #30363D !important;
+              padding-bottom: 10px !important;
+              letter-spacing: 1px !important;
+            }
+
+            .field {
+              border-radius: 8px !important;
+            }
+
+            .field-name {
+              color: #BC8CFF !important;
             }
