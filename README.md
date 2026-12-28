@@ -41,8 +41,6 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
 </p>
 
----
-
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
@@ -50,13 +48,11 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 <img height="180" src="./profile/top-langs.svg" alt="Most used languages" />
 </div>
 
----
 <h2 align="center">📈 GitHub Metrics</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/main/profile/metrics.svg" alt="GitHub Metrics" width="100%" />
 </p>
----
 
 <h2 align="center">🐍 Contribution Activity</h2>
 
@@ -68,10 +64,6 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 </p>
 
 <div align="center">
-
-### 💜 Thanks for visiting my profile!
-
-*Let's build something great together.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:090D18&height=100&section=footer" width="100%" />
 
