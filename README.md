@@ -45,8 +45,14 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 
 <div align="center">
 <img height="180" src="./profile/stats.svg" alt="GitHub statistics" />
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/main/profile/contributions.svg"
+    alt="Yearly GitHub Contributions"
+    width="100%"
+  />
+</p>
 </div>
-
 <h2 align="center">📈 GitHub Metrics</h2>
 
 <p align="center">
