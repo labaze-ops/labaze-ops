@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- HERO -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090D18,45:172554,100:6D28D9&text=YOAN%20BORNE&fontColor=00D9FF&fontSize=58&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=18&descColor=C4B5FD&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:090D18,45:172554,100:6D28D9&text=FULL%20STACK%20DEVELOPER&fontColor=00D9FF&fontSize=58&fontAlignY=42&desc=YOAN%20BORNE&descSize=18&descColor=C4B5FD&descAlignY=62&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -19,7 +19,7 @@
 
 </div>
 
----
+
 
 <!-- ABOUT -->
 <h2 align="center">👨‍💻 ABOUT ME</h2>
@@ -36,7 +36,7 @@ I enjoy designing intuitive interfaces, developing powerful backends and explori
 
 </div>
 
----
+
 
 <!-- TECH STACK -->
 <h2 align="center">⚡ TECHNOLOGY ECOSYSTEM</h2>
@@ -63,7 +63,7 @@ I enjoy designing intuitive interfaces, developing powerful backends and explori
 <img src="https://img.shields.io/badge/NGXS-7C3AED?style=for-the-badge&logo=angular&logoColor=white" />
 </p>
 
----
+
 
 <!-- GITHUB STATS -->
 <h2 align="center">📊 GITHUB PERFORMANCE</h2>
@@ -81,7 +81,7 @@ I enjoy designing intuitive interfaces, developing powerful backends and explori
 <img src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/main/profile/contributions.svg" width="100%" alt="Yearly Contributions" />
 </p>
 
----
+
 
 <!-- DEVELOPER ANALYTICS -->
 <h2 align="center">📈 DEVELOPER ANALYTICS</h2>
@@ -94,7 +94,7 @@ I enjoy designing intuitive interfaces, developing powerful backends and explori
 <img src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/main/profile/metrics.svg" width="100%" alt="Developer Analytics Dashboard" />
 </p>
 
----
+
 
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
@@ -113,7 +113,7 @@ width="100%"
 </picture>
 </p>
 
----
+
 
 <!-- FOOTER -->
 <div align="center">
