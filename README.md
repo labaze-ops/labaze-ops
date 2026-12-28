@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:172554,100:6D28D9&height=190&section=header&text=YOAN%20BORNE&fontSize=48&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=17&descColor=C4B5FD&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:172554,100:6D28D9&height=190&section=header&text=FULL%20STACK%20DEVELOPER&fontSize=48&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=YOAN%20BORNE&descSize=17&descColor=C4B5FD&descAlignY=60" width="100%" />
 
 <a href="https://www.linkedin.com/in/yoan-borne/">
 <img src="https://img.shields.io/badge/LinkedIn-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" />
