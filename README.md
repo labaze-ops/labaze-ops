@@ -55,36 +55,7 @@ I enjoy exploring new technologies and turning ideas into real-world projects.
 </div>
 <h2 align="center">📈 GitHub Metrics</h2>
 
-<h2 align="center">⚡ Languages & Skills</h2>
 
-<h3 align="center">💻 Programming Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,python" />
-</p>
-
-<h3 align="center">🎨 Frontend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,redux,angular,webpack" />
-  <br/>
-  <img src="https://img.shields.io/badge/NGXS-7B42BC?style=for-the-badge&logo=angular&logoColor=white" />
-</p>
-
-<h3 align="center">⚙️ Backend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
-  <br/>
-  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" />
-</p>
-
-<h3 align="center">🗄️ Databases</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
-
-<h3 align="center">🚀 DevOps & Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,vercel" />
-</p>
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
