@@ -25,9 +25,15 @@ N'hésitez pas à explorer mes projets ci-dessous et à me faire part de vos com
 <h2 align="center">🐍 My GitHub Contributions</h2>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/labaze-ops/labaze-ops/output/github-snake-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/labaze-ops/labaze-ops/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
 </p>
